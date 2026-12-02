@@ -1,7 +1,8 @@
 using Tyuiu.KonevkaAS.Sprint5.Task0.V9.Lib;
-namespace Tyuiu.KonevkaAS.Sprint5.Task0.V9.Test
+namespace Tyuiu.KonevkaAS.Sprint5.Task0.V9.Test;
 using System.IO;
 {
+
     public class Tests
     {
         [SetUp]
@@ -20,4 +21,5 @@ using System.IO;
 
         }
     }
+
 }

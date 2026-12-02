@@ -11,7 +11,7 @@ namespace Tyuiu.KonevkaAS.Sprint5.Task1.V26.Test
         [Test]
         public void Test1()
         {
-            string path = @"C:\Users\Admin\AppData\Local\Temp\OutPutFileTask0.txt";
+            string path = @"C:\Users\Admin\AppData\Local\Temp\OutPutFileTask1.txt";
             FileInfo fileinfo = new FileInfo(path);
             bool fileExists = fileinfo.Exists;
             bool wait = true;
