@@ -11,7 +11,11 @@ namespace Tyuiu.KonevkaAS.Sprint5.Task2.V13.Test
         [Test]
         public void Test1()
         {
-            Assert.Pass();
+            string path = @"C:\Users\Admin\AppData\Local\Temp\OutPutFileTask1.txt";
+            FileInfo fileinfo = new FileInfo(path);
+            bool fileExists = fileinfo.Exists;
+            bool wait = true;
+            Assert.AreEqual(true, fileExists);
         }
     }
 }
